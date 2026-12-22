@@ -39,7 +39,7 @@ This repository reflects my progression in offensive security, with a focus on p
 | [PortSwigger](./PortSwigger/README.md) | Active | 28 / 265 labs | Web vulnerabilities and exploitation |
 | [RootMe](./RootMe/README.md) | Active | 38 challenges | Security, networking, crypto, scripting |
 | [OverTheWire](./OverTheWire/README.md) | In progress | Bandit active | Linux fundamentals and systems security |
-| [pwn.college](./pwn.college/README.md) | Active | 39 challenges completed across Start Here and Linux Luminarium | Linux, terminal and challenge environment fundamentals |
+| [pwn.college](./pwn.college/README.md) | Active | 56 challenges completed across Start Here and Linux Luminarium | Linux, terminal and challenge environment fundamentals |
 
 ---
 
