@@ -10,11 +10,11 @@ This repository reflects my progression in offensive security, with a focus on p
 |--------|:-----:|
 | RootMe ranking | 37,565 / 334,723 |
 | RootMe position | Top 11.2% |
-| RootMe points | 480 |
+| RootMe points | 495 |
 | Bellatrix | 1,725 pts, 298th / 2,000 |
 | CyberNSPICE | 1,633 pts, 14th / 100 |
 | PortSwigger | 28 / 265 labs |
-| RootMe challenges | 39 |
+| RootMe challenges | 40 |
 
 ### HTB portfolio snapshot
 
@@ -37,7 +37,7 @@ This repository reflects my progression in offensive security, with a focus on p
 | [HTB](./HackTheBox/README.md) | Active | Ongoing | HTB labs, machines, challenges, and Sherlocks |
 | [OSINT](./OSINT/README.md) | Active | 0 / 75 | Open-source intelligence and investigation |
 | [PortSwigger](./PortSwigger/README.md) | Active | 28 / 265 labs | Web vulnerabilities and exploitation |
-| [RootMe](./RootMe/README.md) | Active | 39 challenges | Security, networking, crypto, scripting |
+| [RootMe](./RootMe/README.md) | Active | 40 challenges | Security, networking, crypto, scripting |
 | [OverTheWire](./OverTheWire/README.md) | In progress | Bandit active | Linux fundamentals and systems security |
 | [pwn.college](./pwn.college/README.md) | Active | 71 challenges completed across Start Here and Linux Luminarium | Linux, terminal and challenge environment fundamentals |
 
@@ -121,14 +121,14 @@ Total participations: 6
 | [Cryptanalysis](./RootMe/Cryptanalysis/) | 2 |
 | [Steganography](./RootMe/Steganography/) | 0 |
 | [Network](./RootMe/Network/) | 17 |
-| [Forensics](./RootMe/Forensics/) | 1 |
+| [Forensics](./RootMe/Forensics/) | 3 |
 | [App - Script](./RootMe/App-Script/) | 3 |
 | [App - System](./RootMe/App-System/) | 0 |
 | [CTF-ATD](./RootMe/CTF-ATD/) | 1 |
 | [Programming](./RootMe/Programming/) | 1 |
 | [Cracking](./RootMe/Cracking/) | 10 |
 | [Realistic](./RootMe/Realistic/) | 1 |
-| Total | 39 |
+| Total | 40 |
 
 ---
 
@@ -138,8 +138,8 @@ Total participations: 6
 |--------|:-----:|
 | Global ranking | 37565 / 334723 |
 | Overall position | Top 11.2% |
-| Total points | 480 |
-| Challenges solved | 38 |
+| Total points | 495 |
+| Challenges solved | 39 |
 | Compromissions | 1 |
 
 ---
