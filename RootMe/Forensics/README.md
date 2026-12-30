@@ -6,7 +6,7 @@ Root-Me — Forensics challenges.
 
 | Solved | Total |
 |:------:|:-----:|
-|   4    |   4    |
+|   5    |   5    |
 
 ---
 
@@ -18,3 +18,4 @@ Root-Me — Forensics challenges.
 | 02 | Capture This | Medium | 15 | [README](./02-capture-this/README.md) |
 | 03 | Command & Control - Niveau 2 | Medium | 15 | [README](./03-command-and-control-level-2/README.md) |
 | 04 | MasterKee | Medium | 15 | [README](./04-masterkee/README.md) |
+| 05 | Docker Layers | Medium | 20 | [README](./05-docker-layers/README.md) |

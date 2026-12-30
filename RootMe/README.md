@@ -14,11 +14,11 @@ Each folder contains one subfolder per challenge with a detailed writeup.
 | [Cryptanalysis](./Cryptanalysis/)    | Cryptanalysis   |   4    |
 | [Steganography](./Steganography/)    | Steganography   |   0    |
 | [Network](./Network/)                | Network         |   20   |
-| [Forensics](./Forensics/)            | Forensics       |   4    |
+| [Forensics](./Forensics/)            | Forensics       |   5    |
 | [App-Script](./App-Script/)          | App - Script    |   3    |
 | [App-System](./App-System/)          | App - System    |   0    |
 | [CTF-ATD](./CTF-ATD/)                | CTF-ATD         |   1    |
 | [Programming](./Programming/)        | Programming     |   1    |
 | [Cracking](./Cracking/)              | Cracking        |   10   |
 | [Realistic](./Realistic/)            | Realistic       |   1    |
-| **Total**                            |                 | **47** |
+| **Total**                            |                 | **48** |
