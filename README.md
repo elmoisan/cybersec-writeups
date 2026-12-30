@@ -8,13 +8,13 @@ This repository reflects my progression in offensive security, with a focus on p
 
 | Metric | Value |
 |--------|:-----:|
-| RootMe ranking | 37,565 / 334,723 |
-| RootMe position | Top 11.2% |
-| RootMe points | 530 |
+| RootMe ranking | 26,312 |
+| RootMe points | 665 |
+| RootMe compromissions | 1 |
 | Bellatrix | 1,725 pts, 298th / 2,000 |
 | CyberNSPICE | 1,633 pts, 14th / 100 |
 | PortSwigger | 28 / 265 labs |
-| RootMe challenges | 42 |
+| RootMe challenges | 49 |
 
 ### HTB portfolio snapshot
 
@@ -37,7 +37,7 @@ This repository reflects my progression in offensive security, with a focus on p
 | [HTB](./HackTheBox/README.md) | Active | Ongoing | HTB labs, machines, challenges, and Sherlocks |
 | [OSINT](./OSINT/README.md) | Active | 0 / 75 | Open-source intelligence and investigation |
 | [PortSwigger](./PortSwigger/README.md) | Active | 28 / 265 labs | Web vulnerabilities and exploitation |
-| [RootMe](./RootMe/README.md) | Active | 42 challenges | Security, networking, crypto, scripting |
+| [RootMe](./RootMe/README.md) | Active | 49 challenges | Security, networking, crypto, scripting |
 | [OverTheWire](./OverTheWire/README.md) | In progress | Bandit active | Linux fundamentals and systems security |
 | [pwn.college](./pwn.college/README.md) | Active | 71 challenges completed across Start Here and Linux Luminarium | Linux, terminal and challenge environment fundamentals |
 
@@ -118,17 +118,17 @@ Total participations: 6
 |----------|:------:|
 | [Web - Client](./RootMe/Web-Client/) | 0 |
 | [Web - Server](./RootMe/Web-Serveur/) | 3 |
-| [Cryptanalysis](./RootMe/Cryptanalysis/) | 2 |
+| [Cryptanalysis](./RootMe/Cryptanalysis/) | 4 |
 | [Steganography](./RootMe/Steganography/) | 0 |
-| [Network](./RootMe/Network/) | 17 |
-| [Forensics](./RootMe/Forensics/) | 5 |
+| [Network](./RootMe/Network/) | 20 |
+| [Forensics](./RootMe/Forensics/) | 6 |
 | [App - Script](./RootMe/App-Script/) | 3 |
 | [App - System](./RootMe/App-System/) | 0 |
 | [CTF-ATD](./RootMe/CTF-ATD/) | 1 |
 | [Programming](./RootMe/Programming/) | 1 |
 | [Cracking](./RootMe/Cracking/) | 10 |
 | [Realistic](./RootMe/Realistic/) | 1 |
-| Total | 42 |
+| Total | 49 |
 
 ---
 
@@ -136,10 +136,9 @@ Total participations: 6
 
 | Metric | Value |
 |--------|:-----:|
-| Global ranking | 37565 / 334723 |
-| Overall position | Top 11.2% |
-| Total points | 530 |
-| Challenges solved | 41 |
+| Global ranking | 26,312 |
+| Total points | 665 |
+| Challenges solved | 49 |
 | Compromissions | 1 |
 
 ---

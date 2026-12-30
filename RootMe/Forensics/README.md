@@ -6,7 +6,7 @@ Root-Me — Forensics challenges.
 
 | Solved | Total |
 |:------:|:-----:|
-|   5    |   5    |
+|   6    |   6    |
 
 ---
 
@@ -19,3 +19,4 @@ Root-Me — Forensics challenges.
 | 03 | Command & Control - Niveau 2 | Medium | 15 | [README](./03-command-and-control-level-2/README.md) |
 | 04 | MasterKee | Medium | 15 | [README](./04-masterkee/README.md) |
 | 05 | Docker Layers | Medium | 20 | [README](./05-docker-layers/README.md) |
+| 06 | Exfiltration ICMP | Medium | 20 | [README](./06-exfiltration-icmp/README.md) |
